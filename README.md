@@ -32,7 +32,7 @@ The discussion forum will later be separated from the publishing site at `poetic
 
 Vercel recommends a `www` address as the main one. Using `poetical.one` without `www` also works.
 
-**`poetical.network` also carries email.** Redirecting its website does not affect mail. But if you move its DNS to Cloudflare, bring every email record with it, or mail to `ranasoca@poetical.network` can stop arriving. The steps below cover this.
+**`poetical.network` also carries email.** Redirecting its website does not affect mail. But if you move its DNS to Cloudflare, bring every email record with it, or mail to `connect@poetical.network` can stop arriving. The steps below cover this.
 
 ## 1. Deploy to Vercel
 
@@ -52,14 +52,14 @@ Skip any domain that is already on Cloudflare. Do `poetical.network` last, becau
 4. Set any hostname used for mail to **DNS only** (grey cloud). Turn off CNAME flattening for DKIM and autodiscover CNAME records.
 5. If DNSSEC is on, turn it off at the registrar first. Otherwise the domain can become unreachable.
 6. At the registrar, change the nameservers to the two Cloudflare gives you.
-7. When Cloudflare lists `poetical.network` as active, send a test email to `ranasoca@poetical.network` from another account, and send one back.
+7. When Cloudflare lists `poetical.network` as active, send a test email to `connect@poetical.network` from another account, and send one back.
 
 ## 3. Point the domains at Vercel
 
 1. In Cloudflare, add the records Vercel shows for each domain, set to **DNS only**.
 2. Replace only old A, AAAA or CNAME records for the domain itself and for `www`. Leave MX and TXT records alone.
 3. Wait until Vercel lists every domain as valid, then check that `https://poetical.one` opens and the others redirect to it.
-4. Send another test email to `ranasoca@poetical.network`.
+4. Send another test email to `connect@poetical.network`.
 
 You can stop here. Vercel has its own CDN and recommends using Cloudflare for DNS only.
 

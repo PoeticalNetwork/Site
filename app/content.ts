@@ -7,7 +7,7 @@
 export const site = {
   name: "Pœtical Network", // SLIDE
 
-  contact: "ranasoca@poetical.network", // OWNER
+  contact: "connect@poetical.network", // OWNER
 
   founder: "rānā, founder", // OWNER
 

@@ -33,7 +33,7 @@ The look follows ssi.inc: one narrow column of plain serif text on white, a bold
 
 ## Decisions by rānā
 
-- The page names rānā as founder and links to LinkedIn. Contact is `ranasoca@poetical.network`.
+- The page names rānā as founder and links to LinkedIn. The Connect link goes to `connect@poetical.network`.
 - Do not name members, employers, customers or related companies on the page, in code, in commit messages or anywhere else in this repository. Ask rānā first.
 - `poetical.one` is the main address. `poetical.network`, `poeticalnetwork.com` and `poeticalnetwork.org` redirect to it for now.
 - `poetical.network` also carries email. Never remove its mail records when changing DNS.
