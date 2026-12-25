@@ -12,7 +12,7 @@ export default function Home() {
         <a href={site.linkedin}>{site.founder}</a>, {site.role}
       </p>
       <p>
-        <a href={`mailto:${site.contact}`}>Connect</a>
+        <a href={`mailto:${site.contact}`}>{site.connect}</a>
       </p>
     </main>
   );

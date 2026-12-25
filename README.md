@@ -16,10 +16,6 @@ npm run dev
 
 Open http://localhost:3000. To check a production build, run `npm run build` and then `npm start`.
 
-## Before it goes live
-
-In `app/content.ts`, confirm or replace the one line still marked `GUESS`.
-
 ## Domains
 
 `poetical.one` is the main address. For now, the others all redirect to it:

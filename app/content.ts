@@ -5,9 +5,30 @@
 // GUESS = draft text. Confirm or replace it.
 
 export const site = {
-  name: "Pœtical Network", // SLIDE
+  name: "Pœtical Network", // OWNER
 
-  contact: "connect@poetical.network", // OWNER
+  // OWNER. Used only as the search and link preview description.
+  description:
+    "A dedicated network for the people leading AI transformation from within: executives and architects in the world’s most demanding technological environments.",
+
+  // OWNER
+  headline: "AI will transform every industry.",
+
+  // OWNER. Each line is its own paragraph.
+  paragraphs: [
+    "Leading that transformation from within is the most important organizational challenge of our time.",
+    "We have started a dedicated network for the people doing the work: executives and architects in the world’s most demanding technological environments.",
+    "It’s called Pœtical Network.",
+    "Connecting internal champions is our mission and our sole focus.",
+    "It began as one-on-one calls. Across every conversation, the same critical questions kept surfacing—subjects that are taboo at work and buried online.",
+    "Why does our data infrastructure fail? How do we lead with empathy while teams adapt to AI? How do people take charge of the change?",
+    "We are building one place to solve them: a network of linked pages across distributed systems, martech, AI, and more.",
+    "We approach technical architecture and human leadership in tandem, treating both as essential problems to be solved with rigor and honesty.",
+    "Our model means no noise, no vendor pitches, and no distraction. Members write by invitation only, keeping the signal absolute. Once the first foundational pages exist, anyone can read them.",
+    "We are assembling a lean, trusted group of the world’s best operators and thinkers dedicated to navigating this shift.",
+    "If you are leading this change inside your organization, we want to hear from you.",
+    "Now is the time. Reach out.",
+  ],
 
   founder: "rānā", // OWNER
 
@@ -15,31 +36,7 @@ export const site = {
 
   linkedin: "https://www.linkedin.com/in/ranasoca/", // OWNER
 
-  // SLIDE. Used only as the search and link preview description.
-  description:
-    "Pœtical Network is a coalition of executives and architects from the world’s most demanding technological environments.",
+  connect: "Connect", // OWNER
 
-  // OWNER
-  headline:
-    "AI is going to change every industry. The people who will lead that change are the champions inside their own organizations.",
-
-  paragraphs: [
-    // OWNER and SLIDE
-    "Pœtical Network connects them. It is a coalition of executives and architects from the world’s most demanding technological environments.",
-
-    // OWNER
-    "It began as one-on-one calls. Those calls showed the need for one coherent place to talk.",
-
-    // OWNER
-    "We are building that place: a network of linked pages for subjects that are taboo elsewhere, or buried on online platforms. Why does our current data infrastructure not work? Why does empathy matter while people adjust to the changes AI brings, and how do they take charge of them?",
-
-    // OWNER
-    "The topics span distributed systems, martech, AI and more.",
-
-    // OWNER: from the choices made on the wiki plan.
-    "Invited members write the pages. Once the first good ones exist, anyone will be able to read them.",
-
-    // GUESS
-    "If you are leading this change in your organization, we would like to hear from you.",
-  ],
+  contact: "connect@poetical.network", // OWNER
 };
