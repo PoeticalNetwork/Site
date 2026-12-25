@@ -29,7 +29,7 @@ Each line of text is marked `SLIDE`, `OWNER` or `GUESS`. Do not present a `GUESS
 
 ## Style
 
-The look follows ssi.inc: one narrow column of plain serif text on white, a bold title, short paragraphs and blue underlined links. Do not add images, web fonts, animation, cards, navigation or a UI library unless rānā asks. Write short, plain, declarative sentences.
+The look follows an online essay in the manner of Paul Graham's site: one 435px column of Times, indented from the left edge of a white page, with a 1.4 line height and one line of text size between paragraphs, a near-black title, dark gray underlined links, neutral colors only, nothing else. Serif type only, never sans-serif. System fonts only. Do not add images, web fonts, animation, cards, navigation or a UI library unless rānā asks. Write short, plain, declarative sentences.
 
 ## Decisions by rānā
 
