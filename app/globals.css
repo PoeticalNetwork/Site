@@ -10,8 +10,8 @@ body {
 main {
   box-sizing: border-box;
   max-width: 690px;
-  margin: 0 auto;
-  padding: 48px 20px;
+  margin: 0;
+  padding: 48px;
 }
 
 h1 {
@@ -44,5 +44,9 @@ a:visited {
 
   h2 {
     font-size: 18px;
+  }
+
+  main {
+    padding: 48px 20px;
   }
 }
