@@ -8,9 +8,8 @@ export default function Home() {
       {site.paragraphs.map((text) => (
         <p key={text}>{text}</p>
       ))}
-      <p>{site.founder}</p>
       <p>
-        <a href={site.linkedin}>LinkedIn</a>
+        <a href={site.linkedin}>{site.founder}</a>, {site.role}
       </p>
       <p>
         <a href={`mailto:${site.contact}`}>Connect</a>

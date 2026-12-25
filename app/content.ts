@@ -9,7 +9,9 @@ export const site = {
 
   contact: "connect@poetical.network", // OWNER
 
-  founder: "rānā, founder", // OWNER
+  founder: "rānā", // OWNER
+
+  role: "founder", // OWNER
 
   linkedin: "https://www.linkedin.com/in/ranasoca/", // OWNER
 
